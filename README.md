@@ -152,6 +152,5 @@ DELETE /api/notifications/{id}
 * работы с Kafka
 * реализации Outbox Pattern
 * построения микросервисной архитектуры
-* написания production-ready backend кода
 
 
